@@ -22,7 +22,7 @@
     },
     "homepage": "https://codidact.org",
     "devDependencies": {
-        "@babel/cli": "^7.28.0",
+        "@babel/cli": "^8.1.5",
         "@babel/core": "^7.28.0",
         "@babel/node": "^7.28.0",
         "@babel/plugin-transform-class-properties": "^7.27.1",
@@ -39,7 +39,7 @@
         "mkdirp": "^3.0.1",
         "postcss-loader": "^8.1.1",
         "prettier": "^3.6.2",
-        "rimraf": "^6.0.1",
+        "rimraf": "^6.1.4",
         "sass": "^1.89.2",
         "sass-loader": "^16.0.5",
         "style-loader": "^4.0.0",
